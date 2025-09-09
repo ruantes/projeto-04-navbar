@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+.content {
+    padding: 20px;
+    text-align: center;
+}
+
+/* O CABEÇALHO - O FOCO DO ESTUDO */
+
+.main-header {
+    background-color: #ffffff;
+    padding: 15px 30px; /* 15px para cima e 30px para os lados */
+    box-shadow: 0.2px 5px rgba(0,0,0, 0.1);
+
+    /* APROFUNDANDO NO FLEXBOX */
+
+    display: flex; /* Transforma o header em um flex container */
+
+    /* "justify-content" controla o alinhamento no EIXO PRINCIPAL (horizontal - eixo X) */
+    /* "space-between" Empurra o primeiro item (logo) para o início e o último ítem (nav) para o final, distribuindo o espaço entre eles */
+
+    justify-content: space-between;
+
+    align-items: center; /* Garante que os itens fiquem alinhados verticalmente no centro */
+}
+
+/* ESTILOS DA LOGOTIPO */
+.logo {
+    font-size: 1.8rem; /* Tamanho grande para logo */
+    font-weight: bold;
+    color: #333;
+    text-decoration: none; /* Remove o sublinhar do texto */
+}
+
+/* ESTILOS DA NAVEGAÇÃO (NAV) */
+
+/* Estilos para lista (ul) */
+.main-nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none; /* Remove os pontos (bullets) da lista */
+    display: flex; /* Ao transformar o ul em flex container, torna os li alinhados lado a lado */
+    gap: 25px; /* Cria um espaço entre os itens da navbar */
+}
+
+/* Estilos para os links a dentro da navbar */
+.main-nav a {
+    text-decoration: none;
+    color: #555;
+    font-size: 1.5rem;
+    font-weight: 500;
+    padding-bottom: 5px; /* Espaço para o :hover aparecer */
+    transition: color 0.3s, border-bottom-color 0.3s; /* Animação suave */
+}
+
+/* A pseudo-classe hover aplica estilos quando o usuário passa o mouse em cima do elemento. É essencial para dar o feedback ao usuário. */
+
+.main-nav a:hover {
+    color: #007bff; /* Muda a cor do texto */
+    border-bottom: 2px solid #007bff; /* Adiciona uma borda inferior */
+}
+
+
